@@ -9,8 +9,6 @@ $categories=get_categories($arguments);
   if ($l1 != $l2) {
     $l1 = $l2;
   echo "<h2>$l1</h2>";
-
-      }
+  }
   echo  '<li><a href="' . get_category_link($category->term_id) . '">' . $category->name . '</a></li>';
-     
   }
